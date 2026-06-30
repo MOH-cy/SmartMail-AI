@@ -1,0 +1,11 @@
+From: hr@techcompany.com
+
+Subject: Interview Invitation
+
+Body:
+Hello Mohammad,
+
+We are pleased to invite you for an interview for the Cyber Security position next Thursday at 10:00 AM.
+
+Best regards,
+HR Team
