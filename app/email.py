@@ -6,8 +6,8 @@ class Email:
 
     def display(self):
         print("=" * 50)
-        print(f"Sender : {self.sender}")
-        print(f"Subject: {self.subject}")
+        print(f"Sender : {self.sender}")   #1
+        print(f"Subject: {self.subject}")  #2
         print()
         print("Body:")
         print(self.body)
